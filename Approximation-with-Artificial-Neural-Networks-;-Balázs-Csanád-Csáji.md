@@ -25,3 +25,4 @@
 5.  Contextual Information : 뉴럴 네트워크의 모든 뉴런들은 다른 전체 노드들과 잠재적으로 영향을 미치며 이런 구조가 어떠한 하나의 지식을 나타내게 됩니다.
 
 인공 신경망에서 뉴런의 구조는 아래와 같이 이루어져 있습니다.
+![](https://user-images.githubusercontent.com/12042494/41165636-221764fc-6b79-11e8-83c1-b316b27acf76.png)
