@@ -26,3 +26,7 @@
 
 인공 신경망에서 뉴런의 구조는 아래와 같이 이루어져 있습니다.
 ![](https://user-images.githubusercontent.com/12042494/41165636-221764fc-6b79-11e8-83c1-b316b27acf76.png)
+이 구조는 McCulloc과 Pitts (1943)의 연구에서 부터 사용되었습니다. (McCulloch-Pitts model)
+
+**[Activation Function]**
+
