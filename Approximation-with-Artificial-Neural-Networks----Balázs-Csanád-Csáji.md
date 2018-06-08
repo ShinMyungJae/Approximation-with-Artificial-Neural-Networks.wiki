@@ -37,3 +37,12 @@
 
 ![](https://user-images.githubusercontent.com/12042494/41165991-1340a9a6-6b7a-11e8-8e85-90cef94308e8.png)
 sigmoid 함수는 s-shaped 로 뉴럴 네트워크를 구성할 때 가장 많이 사용되는 activation function입니다. 가장 중요한 특징으로는 differentiable (미분이 가능한) 특징입니다.
+
+**[Neural Network Computation Power]**
+
+위의 내용을 기반으로 저자는 "What kinds of problems can be solved with neural networks?" 라는 의문을 해결하고자 3가지 순으로 실험을하였습니다.
+
+1.  examine feed-forward network without hidden neurons
+2.  show that the every boolean function can be computed by a feed-forward network with one hidden layer.
+3.  universal approximation theorem can be arbitrary well approximated with a neural network with one hidden layer.
+
