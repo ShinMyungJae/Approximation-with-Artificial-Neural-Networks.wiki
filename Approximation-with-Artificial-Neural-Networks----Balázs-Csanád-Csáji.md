@@ -38,11 +38,13 @@
 ![](https://user-images.githubusercontent.com/12042494/41165991-1340a9a6-6b7a-11e8-8e85-90cef94308e8.png)
 sigmoid 함수는 s-shaped 로 뉴럴 네트워크를 구성할 때 가장 많이 사용되는 activation function입니다. 가장 중요한 특징으로는 differentiable (미분이 가능한) 특징입니다.
 
-**[Neural Network Computation Power]**
+위의 기본적인 논문에서 다루는 사항들에 대한 설명을 마치고, Universal Approximation에 대해 다루는 내용에 대해서 살펴보겠습니다.
 
-위의 내용을 기반으로 저자는 "What kinds of problems can be solved with neural networks?" 라는 의문을 해결하고자 3가지 순으로 실험을하였습니다.
+**[Universal Approximation Theorem]**
 
-1.  examine feed-forward network without hidden neurons
-2.  show that the every boolean function can be computed by a feed-forward network with one hidden layer.
-3.  universal approximation theorem can be arbitrary well approximated with a neural network with one hidden layer.
+Universal approximation theorem은 standard multi-layer feed-forward networks with one hidden layer 가 universal approximators in C(R^m) 이 된다는 이론입니다.
 
+Kurt Hornik (1991) 이 이 이론에서은 neural network의 activation function을 선택하는 문제가 아니라 neural network의 구조 자체의 구성 문제라는 것을 보여주었습니다. 이때, output unit은 언제나 linear 형태라는 것을 가정하였습니다. 자세한 사항은 아래 사진을 통해서 
+쉽게 이해할 수 있습니다.
+n 개의 hidden neuron을 가진 neural network Anf는 함수 f 에 error 내에서 근사한다는 것을 수식적으로 아래와 같이 표현하고 이해할 수 있습니다.
+![](https://user-images.githubusercontent.com/12042494/41168486-13bcab4e-6b81-11e8-84e5-c4c42b434c35.png)
