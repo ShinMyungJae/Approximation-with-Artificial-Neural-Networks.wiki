@@ -30,6 +30,7 @@
 
 **[Activation Function]**
 뉴럴 네트워크에서 사용되는 activation function은 ![](https://user-images.githubusercontent.com/12042494/41165915-d544e4fa-6b79-11e8-82a7-5ba9b6436a6a.png) 로 표현되며 뉴런의 output을 정의합니다. 이 논문에서 언급하는 activation function은 아래와 같은 가정을 따르는 activation function으로 정의합니다. 그리고 이 activation function들은 bounded 된다고 가정합니다.
+
 ![](https://user-images.githubusercontent.com/12042494/41165869-ad117ef8-6b79-11e8-9e59-9e190684b6c6.png)
 
 논문에서 제시하는 여러 activation 중 하나인 sigmoid function은 아래와 같이 생겼습니다.
